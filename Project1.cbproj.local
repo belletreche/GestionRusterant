@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/10/25 19:36:24.000.254,=C:\Users\dell\OneDrive\Desktop\Documents\Embarcadero\Studio\Projets\Project1PCH1.h</Transaction>
+    <Transaction>2025/10/25 19:36:25.000.890,=C:\Users\dell\OneDrive\Desktop\Documents\Embarcadero\Studio\Projets\Unit2.cpp</Transaction>
+    <Transaction>2025/11/17 08:55:20.000.821,=C:\Users\dell\OneDrive\Desktop\Documents\Embarcadero\Studio\Projets\Project1PCH1.h</Transaction>
+    <Transaction>2025/11/17 08:55:20.000.874,=C:\Users\dell\OneDrive\Desktop\Documents\Embarcadero\Studio\Projets\Unit2.cpp</Transaction>
+    <Transaction>2025/11/17 10:06:30.000.763,C:\Users\dell\OneDrive\Desktop\Documents\Embarcadero\Studio\Projets\Unit2.cpp=C:\Users\dell\OneDrive\Desktop\GestionRusterant\Unit2.cpp</Transaction>
+    <Transaction>2025/11/17 10:06:30.000.763,C:\Users\dell\OneDrive\Desktop\Documents\Embarcadero\Studio\Projets\Unit2.h=C:\Users\dell\OneDrive\Desktop\GestionRusterant\Unit2.h</Transaction>
+    <Transaction>2025/11/17 10:06:30.000.792,C:\Users\dell\OneDrive\Desktop\Documents\Embarcadero\Studio\Projets\Project1.cbproj=C:\Users\dell\OneDrive\Desktop\GestionRusterant\Project1.cbproj</Transaction>
+    <Transaction>2025/11/17 10:06:30.000.739,C:\Users\dell\OneDrive\Desktop\Documents\Embarcadero\Studio\Projets\Project1PCH1.h=C:\Users\dell\OneDrive\Desktop\GestionRusterant\Project1PCH2.h</Transaction>
+    <Transaction>2025/11/17 10:06:30.000.763,C:\Users\dell\OneDrive\Desktop\Documents\Embarcadero\Studio\Projets\Unit2.dfm=C:\Users\dell\OneDrive\Desktop\GestionRusterant\Unit2.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
